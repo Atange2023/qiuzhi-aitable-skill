@@ -1,0 +1,7 @@
+interface:
+  display_name: "求知 AI Table"
+  short_description: "表格数据准备、清洗分析、看板报告与追问助手"
+  default_prompt: "Use $qiuzhi-aitable to turn my spreadsheet and analysis goal into a cleaned analysis, dashboard, report, and likely stakeholder Q&A."
+
+policy:
+  allow_implicit_invocation: true
